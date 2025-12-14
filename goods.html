@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+		<link rel="stylesheet" href="goods_style.css" />
+		<script src="script.js" defer></script>
+	</head>
+	<body>
+		<header class="header container">
+			<a href="index.html" class="logo-block">
+				<img src="img/outline.svg" class="logo_img" />
+				<div class="logo-text">Delivery <br />Food</div>
+			</a>
+			<div class="user-actions">
+				<button class="header_btn-1">
+					<img src="img/user.svg" alt="" />
+					<span>Войти</span>
+				</button>
+				<button class="header_btn-2">
+					<img src="img/shopping-cart.svg" alt="" />
+					<span>Корзина</span>
+				</button>
+			</div>
+		</header>
+		<main class="main container">
+			<div class="main_title">
+				<h3 class="main_title-text">Тануки</h3>
+				<div class="block_img">
+					<img src="/img/star.svg" alt="" class="main_rating" />4.5
+				</div>
+				<p class="main_price">От 900 ₽</p>
+				<div class="dot"></div>
+				<p class="main_products-name">Пицца и суши</p>
+			</div>
+
+			<div class="main_content-block">
+				<div class="main_card">
+					<div class="img"><img src="img/goods-1.jpg" /></div>
+					<div class="main_card-info_products">
+						<h4 class="main_card-title">Ролл угорь стандарт</h4>
+						<p class="main_card-subtitle">
+							Рис, угорь, соус унаги, кунжут, водоросли нори.
+						</p>
+						<div class="main_card-button">
+							<button class="main_card-btn">
+								В корзину <img src="img/goods-icon_Cart.svg" alt="" />
+							</button>
+							<span class="main_card-price">250 ₽</span>
+						</div>
+					</div>
+				</div>
+				<div class="main_card">
+					<div class="img"><img src="img/goods-2.jpg" /></div>
+					<div class="main_card-info_products">
+						<h4 class="main_card-title">Калифорния лосось стандарт</h4>
+						<p class="main_card-subtitle">
+							Рис, лосось, авокадо, огурец, майонез, икра масаго, водоросли
+							нори.
+						</p>
+						<div class="main_card-button">
+							<button class="main_card-btn">
+								В корзину <img src="img/goods-icon_Cart.svg" alt="" />
+							</button>
+							<span class="main_card-price">395 ₽</span>
+						</div>
+					</div>
+				</div>
+				<div class="main_card">
+					<div class="img"><img src="img/goods-3.jpg" /></div>
+					<div class="main_card-info_products">
+						<h4 class="main_card-title">Окинава стандарт</h4>
+						<p class="main_card-subtitle">
+							Рис, креветка отварная, сыр сливочный, лосось, огурец свежий...
+						</p>
+						<div class="main_card-button">
+							<button class="main_card-btn">
+								В корзину <img src="img/goods-icon_Cart.svg" alt="" />
+							</button>
+							<span class="main_card-price">250 ₽</span>
+						</div>
+					</div>
+				</div>
+				<div class="main_card">
+					<div class="img"><img src="img/goods-4.jpg" /></div>
+					<div class="main_card-info_products">
+						<h4 class="main_card-title">Цезарь маки хl</h4>
+						<p class="main_card-subtitle">
+							Рис, куриная грудка копченая, икра масаго, томат, айсберг, соус
+							цезарь...
+						</p>
+						<div class="main_card-button">
+							<button class="main_card-btn">
+								В корзину <img src="img/goods-icon_Cart.svg" alt="" />
+							</button>
+							<span class="main_card-price">250 ₽</span>
+						</div>
+					</div>
+				</div>
+				<div class="main_card">
+					<div class="img"><img src="img/goods-5.jpg" /></div>
+					<div class="main_card-info_products">
+						<h4 class="main_card-title">Ясай маки стандарт 185 г</h4>
+						<p class="main_card-subtitle">
+							Рис, помидор свежий, перец болгарский, авокадо, огурец, айсберг
+						</p>
+						<div class="main_card-button">
+							<button class="main_card-btn">
+								В корзину <img src="img/goods-icon_Cart.svg" alt="" />
+							</button>
+							<span class="main_card-price">250 ₽</span>
+						</div>
+					</div>
+				</div>
+				<div class="main_card">
+					<div class="img"><img src="img/goods-6.jpg" /></div>
+					<div class="main_card-info_products">
+						<h4 class="main_card-title">Ролл с креветкой стандарт</h4>
+						<p class="main_card-subtitle">
+							Рис, водоросли нори, креветки отварные, сыр сливочный, огурцы
+						</p>
+						<div class="main_card-button">
+							<button class="main_card-btn">
+								В корзину <img src="img/goods-icon_Cart.svg" alt="" />
+							</button>
+							<span class="main_card-price">250 ₽</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</main>
+
+		<div class="card-modal_overlay hidden">
+			<div class="card-modal">
+				<div class="card-modal_header">
+					<h2 class="card-modal_header-title">Корзина</h2>
+					<span class="card-modal_close">
+						<img src="/img/close.png" alt="" class="modal-close" />
+					</span>
+				</div>
+
+				<div class="card-modal_body">
+					<div class="card-item">
+						<p class="card-item_title">Ролл угорь стандарт</p>
+
+						<div class="card-item_controls">
+							<div class="card-item_controls-price">250 ₽</div>
+
+							<button class="btn card-modal_btn_1">-</button>
+							<div class="card-item_controls-count">1</div>
+							<button class="btn card-modal_btn_2">+</button>
+						</div>
+					</div>
+					<hr class="line" />
+
+					<div class="card-item">
+						<p class="card-item_title">Ролл угорь стандарт</p>
+
+						<div class="card-item_controls">
+							<div class="card-item_controls-price">250 ₽</div>
+
+							<button class="btn card-modal_btn_1">-</button>
+							<div class="card-item_controls-count">1</div>
+							<button class="btn card-modal_btn_2">+</button>
+						</div>
+					</div>
+					<hr class="line" />
+					<div class="card-item">
+						<p class="card-item_title">Ролл угорь стандарт</p>
+						<div class="card-item_controls">
+							<div class="card-item_controls-price">250 ₽</div>
+							<button class="btn card-modal_btn_1">-</button>
+							<div class="card-item_controls-count">1</div>
+							<button class="btn card-modal_btn_2">+</button>
+						</div>
+					</div>
+					<hr class="line" />
+					<div class="card-item">
+						<p class="card-item_title">Ролл угорь стандарт</p>
+						<div class="card-item_controls">
+							<div class="card-item_controls-price">250 ₽</div>
+							<button class="btn card-modal_btn_1">-</button>
+							<div class="card-item_controls-count">1</div>
+							<button class="btn card-modal_btn_2">+</button>
+						</div>
+					</div>
+					<hr class="line" />
+					<div class="card-item">
+						<p class="card-item_title">Ролл угорь стандарт</p>
+						<div class="card-item_controls">
+							<div class="card-item_controls-price">250 ₽</div>
+							<button class="btn card-modal_btn_1">-</button>
+							<div class="card-item_controls-count">1</div>
+							<button class="btn card-modal_btn_2">+</button>
+						</div>
+					</div>
+					<hr class="line" />
+				</div>
+				<div class="cart-modal_footer">
+					<div class="cart-modal_footer-price">1250 ₽</div>
+					<div class="cart-modal_footer-controls">
+						<button class="card-footer_btn-1">Оформить заказ</button>
+						<button class="card-footer_btn-2">Отмена</button>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<footer>
+			<div class="container">
+				<a href="index.html" class="logo-block">
+					<img src="img/outline.svg" class="logo_img" />
+					<div class="logo-text">Delivery <br />Food</div>
+				</a>
+				<div class="footer_nav">
+					<ul>
+						<li><a href="#">Ресторанам </a></li>
+						<li><a href="#">Курьерам</a></li>
+						<li><a href="#">Пресс-центр</a></li>
+						<li><a href="#">Контакты</a></li>
+					</ul>
+				</div>
+				<div class="footer_social">
+					<a href="#"><img src="/img/insta.png" alt="" /></a>
+					<a href="#"><img src="/img/facebooke.png" alt="" /></a>
+					<a href="#"><img src="img/tik tok.png" alt="" /></a>
+				</div>
+			</div>
+		</footer>
+		<div class="overlay hidden modal__close"></div>
+	</body>
+</html>
